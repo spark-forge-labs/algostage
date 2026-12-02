@@ -1,0 +1,8 @@
+{
+  "name": "AlgoStage \u2014 Learn DSA by watching it run",
+  "description": "Free DSA learning: animated, narrated walkthroughs synced to the code, an in-browser Python editor with real test cases, and roadmaps for DSA, AI/ML and web dev.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
